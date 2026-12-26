@@ -1,0 +1,162 @@
+{
+  "G1_2": [
+    {
+      "Reward": "+10% Cold Res",
+      "Note": "Kill Beira of the Rotten Pack, take the Head of the Winter Wolf"
+    }
+  ],
+  "G1_11": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Crowbell (side area with pit arena)"
+    }
+  ],
+  "G1_12": [
+    {
+      "Reward": "+30 Spirit",
+      "Note": "Activate Ritual Altars, kill the King in the Mists, take the Gembloom Skull"
+    }
+  ],
+  "G1_13_1": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Find Una's Lute in a village hut"
+    }
+  ],
+  "G1_15": [
+    {
+      "Reward": "+20 Max Life",
+      "Note": "Read the Psalm of Madness, kill Candlemass, take Candlemass' Essence"
+    }
+  ],
+  "G2_4_1": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Kabala, Constrictor Queen (underground pit)"
+    }
+  ],
+  "Deshar": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Loot the Final Letter from Fallen Dekhara"
+    }
+  ],
+  "G2_9_2": [
+    {
+      "Reward": "+10% Lightning Res",
+      "Note": "Pray at the Sisters of Garukhan shrine"
+    }
+  ],
+  "G2_6": [
+    {
+      "Reward": "+1 Charm Slot (+30% charges or duration)",
+      "Note": "Place the Sun Clan and Kabala Clan Relics on the Relic Altar"
+    }
+  ],
+  "G3_3": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Mighty Silverfist"
+    }
+  ],
+  "The Venom Crypts": [
+    {
+      "Reward": "Stun / Ailment threshold or Mana regen (choice)",
+      "Note": "Get the Corpse-snake Venom"
+    }
+  ],
+  "G3_7": [
+    {
+      "Reward": "+30 Spirit",
+      "Note": "Kill Ignagduk, the Bog Witch, take the Gemrot Skull"
+    }
+  ],
+  "Jiquani's Machinarium": [
+    {
+      "Reward": "+10% Fire Res",
+      "Note": "Open Blackjaw's room with a Small Soul Core, kill him, take the Flame Core"
+    }
+  ],
+  "G3_16": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Place a Sacrificial Heart on the Blood Sacrifice altar"
+    }
+  ],
+  "Journey's End": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Omniphobia, Fear Manifest"
+    }
+  ],
+  "G4_4_2": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Yama the White, enter the Trial of the Ancestors (Silver Coin)"
+    },
+    {
+      "Reward": "Tattoos: +5 attribute or +5% res x3",
+      "Note": "Pass the three Tests of Strength"
+    }
+  ],
+  "Eye of Hinekora": [
+    {
+      "Reward": "+5% Max Mana",
+      "Note": "Find the Silent Hall near the end of the zone"
+    }
+  ],
+  "G4_5_1": [
+    {
+      "Reward": "+30% flask Life or Mana recovery",
+      "Note": "Goddess of Justice in the Chapel"
+    }
+  ],
+  "G4_5_2": [
+    {
+      "Reward": "+30% flask Life or Mana recovery",
+      "Note": "Goddess of Justice in the Chapel"
+    }
+  ],
+  "G4_3_1": [
+    {
+      "Reward": "Kaom's or Rakiata's Lesson (defences)",
+      "Note": "Kill the Great White One, take the Shark Fin"
+    }
+  ],
+  "G5_3_1": [
+    {
+      "Reward": "5% increased Max Life",
+      "Note": "Destroy the Roach Nests on the Waterwheel (vial from Elwynian)"
+    }
+  ],
+  "G5_6": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Thrax, pick up Veronica"
+    }
+  ],
+  "G5_8_2": [
+    {
+      "Reward": "+40 Spirit",
+      "Note": "Destroy the Heart of the Blight, take the Gemcrust Skull"
+    }
+  ],
+  "G5_4": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Armando, the Showman, read his Book of Specialisation"
+    }
+  ],
+  "G6_5": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill Oriana, the Fractured"
+    }
+  ],
+  "G6_6_2": [
+    {
+      "Reward": "+2 Passive",
+      "Note": "Kill the Beast, then speak to Doryani"
+    }
+  ]
+}
