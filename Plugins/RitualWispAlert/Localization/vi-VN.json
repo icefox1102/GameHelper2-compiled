@@ -1,0 +1,12 @@
+{
+  "plugin.description": "Vẽ vòng tròn phạm vi quanh các wisp Ritual đang hoạt động và đổi màu khi người chơi vào phạm vi hiệu lực.",
+  "settings.enable_overlay": "Vẽ vòng phạm vi wisp Ritual",
+  "settings.hide_unfocused_or_paused": "Ẩn khi game mất focus hoặc tạm dừng",
+  "settings.inside_color": "Màu khi ở trong phạm vi",
+  "settings.offset_x": "Độ lệch tâm X",
+  "settings.offset_y": "Độ lệch tâm Y",
+  "settings.offset_z": "Độ lệch chiều cao",
+  "settings.outside_color": "Màu khi ở ngoài phạm vi",
+  "settings.radius": "Bán kính vòng tròn (mét)",
+  "settings.thickness": "Độ dày vòng tròn"
+}

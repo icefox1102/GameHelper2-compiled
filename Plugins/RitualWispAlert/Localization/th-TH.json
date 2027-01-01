@@ -1,0 +1,12 @@
+{
+  "plugin.description": "วาดวงกลมระยะรอบ wisp ของ Ritual ที่ทำงานอยู่ และเปลี่ยนสีเมื่อผู้เล่นเข้าสู่ระยะที่มีผล",
+  "settings.enable_overlay": "วาดวงกลมระยะ wisp ของ Ritual",
+  "settings.hide_unfocused_or_paused": "ซ่อนขณะที่เกมไม่ได้โฟกัสหรือหยุดชั่วคราว",
+  "settings.inside_color": "สีขณะอยู่ในระยะ",
+  "settings.offset_x": "ค่าชดเชยจุดศูนย์กลาง X",
+  "settings.offset_y": "ค่าชดเชยจุดศูนย์กลาง Y",
+  "settings.offset_z": "ค่าชดเชยความสูง",
+  "settings.outside_color": "สีขณะอยู่นอกระยะ",
+  "settings.radius": "รัศมีวงกลม (เมตร)",
+  "settings.thickness": "ความหนาวงกลม"
+}

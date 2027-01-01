@@ -1,0 +1,12 @@
+{
+  "plugin.description": "Dessine un cercle de portée autour des feux follets de Ritual actifs et change sa couleur quand le joueur entre dans la portée effective.",
+  "settings.enable_overlay": "Dessiner le cercle de portée des feux follets de Ritual",
+  "settings.hide_unfocused_or_paused": "Masquer quand le jeu n'a pas le focus ou est en pause",
+  "settings.inside_color": "Couleur à l'intérieur de la portée",
+  "settings.offset_x": "Décalage X du centre",
+  "settings.offset_y": "Décalage Y du centre",
+  "settings.offset_z": "Décalage de hauteur",
+  "settings.outside_color": "Couleur à l'extérieur de la portée",
+  "settings.radius": "Rayon du cercle (mètres)",
+  "settings.thickness": "Épaisseur du cercle"
+}

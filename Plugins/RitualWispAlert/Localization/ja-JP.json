@@ -1,0 +1,12 @@
+{
+  "plugin.description": "アクティブな儀式のウィスプの周囲に範囲の円を描画し、プレイヤーが有効範囲に入ると色を変えます。",
+  "settings.enable_overlay": "儀式のウィスプの範囲円を描画",
+  "settings.hide_unfocused_or_paused": "ゲームがフォーカスされていない、またはポーズ中は非表示",
+  "settings.inside_color": "範囲内の色",
+  "settings.offset_x": "中心の X オフセット",
+  "settings.offset_y": "中心の Y オフセット",
+  "settings.offset_z": "高さのオフセット",
+  "settings.outside_color": "範囲外の色",
+  "settings.radius": "円の半径 (メートル)",
+  "settings.thickness": "円の太さ"
+}

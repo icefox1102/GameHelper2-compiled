@@ -1,0 +1,12 @@
+{
+  "plugin.description": "Dibuja un círculo de alcance alrededor de los wisps de Ritual activos y cambia su color cuando el jugador entra en el alcance efectivo.",
+  "settings.enable_overlay": "Dibujar círculo de alcance de los wisps de Ritual",
+  "settings.hide_unfocused_or_paused": "Ocultar mientras el juego no tiene el foco o está en pausa",
+  "settings.inside_color": "Color dentro del alcance",
+  "settings.offset_x": "Desplazamiento X del centro",
+  "settings.offset_y": "Desplazamiento Y del centro",
+  "settings.offset_z": "Desplazamiento de altura",
+  "settings.outside_color": "Color fuera del alcance",
+  "settings.radius": "Radio del círculo (metros)",
+  "settings.thickness": "Grosor del círculo"
+}

@@ -1,0 +1,12 @@
+{
+  "plugin.description": "Zeichnet einen Reichweitenkreis um aktive Ritual-Wisps und ändert seine Farbe, wenn der Spieler die effektive Reichweite betritt.",
+  "settings.enable_overlay": "Reichweitenkreis der Ritual-Wisps zeichnen",
+  "settings.hide_unfocused_or_paused": "Ausblenden, solange das Spiel nicht fokussiert oder pausiert ist",
+  "settings.inside_color": "Farbe innerhalb der Reichweite",
+  "settings.offset_x": "Mittelpunkt-Versatz X",
+  "settings.offset_y": "Mittelpunkt-Versatz Y",
+  "settings.offset_z": "Höhenversatz",
+  "settings.outside_color": "Farbe außerhalb der Reichweite",
+  "settings.radius": "Kreisradius (Meter)",
+  "settings.thickness": "Kreisstärke"
+}
